@@ -1,3 +1,4 @@
+[![wakatime](https://wakatime.com/badge/user/451e6659-2206-4de5-9326-9514c6120e9b.svg)](https://wakatime.com/@451e6659-2206-4de5-9326-9514c6120e9b)
 # 💫 About Me:
 Developer.<br><br>🔭 I'm currently working on Telegram-bot project's.<br><br>👨‍💻 All of my projects are available at https://makunin.com.<br><br>📝 I regularly write articles on https://makunin.com.
 
