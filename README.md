@@ -1,4 +1,4 @@
-[![wakatime](https://wakatime.com/badge/user/451e6659-2206-4de5-9326-9514c6120e9b.svg)](https://wakatime.com/@451e6659-2206-4de5-9326-9514c6120e9b)
+[![wakatime](https://wakatime.com/badge/user/451e6659-2206-4de5-9326-9514c6120e9b.svg)](https://wakatime.com/@451e6659-2206-4de5-9326-9514c6120e9b) [![CodeTime Badge](https://shields.jannchie.com/endpoint?style=flat&color=0284c7&url=https%3A%2F%2Fcodetime.dev%2Fv3%2Fusers%2Fshield%3Fuid%3D32628)](https://codetime.dev)
 # 💫 About Me:
 **AI Developer**<br><br>I build AI applications and develop Telegram bots.<br><br>👨‍💻 All of my projects are available at https://makunin.com.
 
